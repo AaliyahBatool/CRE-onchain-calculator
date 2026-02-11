@@ -1,0 +1,65 @@
+# -------------------------
+# Dependencies
+# -------------------------
+node_modules/
+.bun/
+.pnp/
+.pnp.js
+
+# -------------------------
+# Build Output
+# -------------------------
+dist/
+build/
+out/
+coverage/
+
+# -------------------------
+# Environment Variables (CRITICAL)
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# CRE Generated Files
+# -------------------------
+.cre/
+.cre-cache/
+.cre-settings/
+.cre-deployments/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+npm-debug.log*
+bun-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# Temporary Files
+# -------------------------
+*.tsbuildinfo
+*.swp
+*.tmp
+
+# -------------------------
+# Secrets / Private Keys
+# -------------------------
+private.key
+secrets.json
+wallet.json
